@@ -28,6 +28,8 @@ def sanity_check(text: str) -> list[str]:
     for word in ROUGH_WORDS:
         if word in text.lower():
             issues.append(f"excuse is not clean: contains {word!r}")
+    if "slide" not in text.lower():
+        issues.append("excuse lost its meeting-room evidence (the slide)")
     return issues
 
 
