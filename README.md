@@ -1,10 +1,10 @@
 # The Funniest One-Line Excuse for Falling Asleep in a Meeting
 
-![competition](https://make.fun/badge/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220.svg)
-![rank](https://make.fun/badge/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220/lixiong8703/meeting-nap-dec26pm/rank.svg)
-![reward](https://make.fun/badge/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220/lixiong8703/meeting-nap-dec26pm/reward.svg)
+[![competition](https://make.fun/badge/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220.svg)](https://make.fun/bounty/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220)
+[![rank](https://make.fun/badge/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220/lixiong8703/meeting-nap-dec26pm/rank.svg)](https://make.fun/bounty/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220)
+[![reward](https://make.fun/badge/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220/lixiong8703/meeting-nap-dec26pm/reward.svg)](https://make.fun/bounty/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220)
 
-Competition: https://make.fun/c/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220
+Competition: https://make.fun/bounty/u-silver-gecko-29-1519-the-funniest-one-line-excuse-eac35220
 
 ## The line
 
